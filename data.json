@@ -1,0 +1,524 @@
+[
+  {
+    "nome": "Curso 1: Iniciando com HTML e CSS",
+    "data_criacao": "Front-end Básico",
+    "descricao": "Aprenda a estruturar páginas web e aplicar estilos essenciais. O primeiro passo na carreira de Front-end.",
+    "link": "https://www.alura.com.br/curso/html-css-primeiros-passos"
+  },
+  {
+    "nome": "Curso 2: JavaScript Moderno e Lógica de Programação",
+    "data_criacao": "Desenvolvimento Web",
+    "descricao": "Domine o JavaScript ES6, a linguagem essencial para a web e para a lógica de programação de alto nível.",
+    "link": "https://www.alura.com.br/curso/javascript-logica-programacao"
+  },
+  {
+    "nome": "Curso 3: React: Criando Single Page Applications",
+    "data_criacao": "Frameworks Front-end",
+    "descricao": "Construa interfaces de usuário dinâmicas com o framework mais popular do mercado.",
+    "link": "https://www.alura.com.br/curso/react-single-page-applications"
+  },
+  {
+    "nome": "Curso 4: Node.js e Express: Desenvolvendo APIs REST",
+    "data_criacao": "Back-end",
+    "descricao": "Aprenda a criar servidores robustos e eficientes utilizando Node.js e o framework Express.",
+    "link": "https://www.alura.com.br/curso/node-js-express-apis-rest"
+  },
+  {
+    "nome": "Curso 5: Python para Data Science: Análise de Dados",
+    "data_criacao": "Data Science",
+    "descricao": "Introdução à biblioteca Pandas e técnicas essenciais para manipulação e análise de grandes conjuntos de dados.",
+    "link": "https://www.alura.com.br/curso/python-data-science-analise-dados"
+  },
+  {
+    "nome": "Curso 6: Java e Orientação a Objetos: Fundamentos",
+    "data_criacao": "Carreira Java",
+    "descricao": "Dominando a sintaxe da linguagem Java e os pilares da Programação Orientada a Objetos.",
+    "link": "https://www.alura.com.br/curso/java-orientacao-objetos-fundamentos"
+  },
+  {
+    "nome": "Curso 7: Cloud Computing: AWS e a Nuvem",
+    "data_criacao": "DevOps e Cloud",
+    "descricao": "Conheça os serviços fundamentais da Amazon Web Services (AWS) e os conceitos de infraestrutura em nuvem.",
+    "link": "https://www.alura.com.br/curso/cloud-computing-aws-nuvem"
+  },
+  {
+    "nome": "Curso 8: C# e .NET: Desenvolvimento de Aplicações Web",
+    "data_criacao": "Plataformas Microsoft",
+    "descricao": "Crie aplicações web completas e seguras usando a linguagem C# e o ecossistema .NET Core.",
+    "link": "https://www.alura.com.br/curso/csharp-net-aplicacoes-web"
+  },
+  {
+    "nome": "Curso 9: Banco de Dados com SQL e MySQL",
+    "data_criacao": "Banco de Dados",
+    "descricao": "Estrutura de tabelas, consultas avançadas e otimização de performance com a linguagem SQL e o SGBD MySQL.",
+    "link": "https://www.alura.com.br/curso/sql-mysql-banco-dados"
+  },
+  {
+    "nome": "Curso 10: UX Design: Estratégias e Pesquisa",
+    "data_criacao": "Design e Produto",
+    "descricao": "Aprenda a mapear a jornada do usuário e aplicar técnicas de pesquisa para criar produtos melhores.",
+    "link": "https://www.alura.com.br/curso/ux-design-estrategias-pesquisa"
+  },
+  {
+    "nome": "Curso 11: Flutter e Dart: Desenvolvimento Mobile",
+    "data_criacao": "Desenvolvimento Mobile",
+    "descricao": "Construa apps nativos para iOS e Android a partir de uma única base de código com Flutter.",
+    "link": "https://www.alura.com.br/curso/flutter-dart-desenvolvimento-mobile"
+  },
+  {
+    "nome": "Curso 12: Testes Automatizados: TDD e Clean Code",
+    "data_criacao": "Qualidade de Software",
+    "descricao": "Práticas de Test-Driven Development (TDD) e como escrever código limpo e de fácil manutenção.",
+    "link": "https://www.alura.com.br/curso/testes-automatizados-tdd-clean-code"
+  },
+  {
+    "nome": "Curso 13: Kubernetes: Orquestração de Containers",
+    "data_criacao": "DevOps",
+    "descricao": "Gerencie e escale aplicações em containers de forma eficiente com a plataforma Kubernetes.",
+    "link": "https://www.alura.com.br/curso/kubernetes-orquestracao-containers"
+  },
+  {
+    "nome": "Curso 14: Segurança da Informação: Fundamentos",
+    "data_criacao": "Segurança",
+    "descricao": "Entenda os conceitos básicos de cibersegurança, ataques comuns e práticas de proteção.",
+    "link": "https://www.alura.com.br/curso/seguranca-informacao-fundamentos"
+  },
+  {
+    "nome": "Curso 15: Inglês para Programadores: Technical English",
+    "data_criacao": "Soft Skills",
+    "descricao": "Desenvolva o vocabulário técnico necessário para ler documentação e participar de projetos internacionais.",
+    "link": "https://www.alura.com.br/curso/ingles-para-programadores"
+  },
+  {
+    "nome": "Curso 16: Vue.js: Componentes e Reatividade",
+    "data_criacao": "Frameworks Front-end",
+    "descricao": "Crie aplicações SPA com o Vue.js, focando na arquitetura reativa e na composição de componentes.",
+    "link": "https://www.alura.com.br/curso/vue-js-componentes-reatividade"
+  },
+  {
+    "nome": "Curso 17: Machine Learning: Classificação com Scikit-learn",
+    "data_criacao": "Inteligência Artificial",
+    "descricao": "Introdução aos modelos de Machine Learning, focando em algoritmos de classificação e bibliotecas Python.",
+    "link": "https://www.alura.com.br/curso/machine-learning-classificacao-scikit-learn"
+  },
+  {
+    "nome": "Curso 18: Lógica de Programação: Estruturas de Dados",
+    "data_criacao": "Lógica de Programação",
+    "descricao": "Aprofunde-se em arrays, listas, pilhas e filas, entendendo como estruturas de dados afetam a performance.",
+    "link": "https://www.alura.com.br/curso/logica-programacao-estruturas-dados"
+  },
+  {
+    "nome": "Curso 19: Spring Boot: Desenvolvendo uma API Rest em Java",
+    "data_criacao": "Carreira Java",
+    "descricao": "Criação de serviços web robustos utilizando o framework Spring Boot e a linguagem Java.",
+    "link": "https://www.alura.com.br/curso/spring-boot-api-rest-java"
+  },
+  {
+    "nome": "Curso 20: Arquitetura de Software: Microsserviços",
+    "data_criacao": "Arquitetura",
+    "descricao": "Design de sistemas distribuídos, comunicação assíncrona e boas práticas em arquitetura de microsserviços.",
+    "link": "https://www.alura.com.br/curso/arquitetura-software-microsservicos"
+  },
+  {
+    "nome": "Curso 21: Angular: Formulários Reativos e Rotas",
+    "data_criacao": "Frameworks Front-end",
+    "descricao": "Domine o framework Angular, criando formulários complexos e gerenciando o roteamento da aplicação.",
+    "link": "https://www.alura.com.br/curso/angular-formularios-reativos-rotas"
+  },
+  {
+    "nome": "Curso 22: PostgreSQL: Administração e Performance",
+    "data_criacao": "Banco de Dados",
+    "descricao": "Técnicas avançadas de administração de banco de dados e como otimizar consultas complexas no PostgreSQL.",
+    "link": "https://www.alura.com.br/curso/postgresql-administracao-performance"
+  },
+  {
+    "nome": "Curso 23: Git e GitHub: Controle de Versão Essencial",
+    "data_criacao": "DevOps",
+    "descricao": "Aprenda a colaborar em projetos, gerenciar branches e resolver conflitos usando Git e GitHub.",
+    "link": "https://www.alura.com.br/curso/git-github-controle-versao"
+  },
+  {
+    "nome": "Curso 24: SEO: Otimização de Sites para Buscadores",
+    "data_criacao": "Marketing Digital",
+    "descricao": "Estratégias para melhorar o posicionamento do seu site nos resultados de busca do Google.",
+    "link": "https://www.alura.com.br/curso/seo-otimizacao-sites"
+  },
+  {
+    "nome": "Curso 25: TypeScript: Tipagem Estática e Classes",
+    "data_criacao": "Desenvolvimento Web",
+    "descricao": "Implemente tipagem estática opcional em projetos JavaScript para maior segurança e escalabilidade.",
+    "link": "https://www.alura.com.br/curso/typescript-tipagem-estatica-classes"
+  },
+  {
+    "nome": "Curso 26: Docker: Containers e Orquestração",
+    "data_criacao": "DevOps",
+    "descricao": "Crie, gerencie e distribua aplicações em containers com a plataforma Docker.",
+    "link": "https://www.alura.com.br/curso/docker-containers-orquestracao"
+  },
+  {
+    "nome": "Curso 27: Design System: Criação e Implementação",
+    "data_criacao": "Design e Produto",
+    "descricao": "Crie um sistema de design consistente para acelerar o desenvolvimento e manter a coesão visual.",
+    "link": "https://www.alura.com.br/curso/design-system-criacao-implementacao"
+  },
+  {
+    "nome": "Curso 28: Testes em Python: Pytest e Mocks",
+    "data_criacao": "Qualidade de Software",
+    "descricao": "Escreva testes unitários e de integração eficientes para aplicações Python usando Pytest.",
+    "link": "https://www.alura.com.br/curso/testes-python-pytest-mocks"
+  },
+  {
+    "nome": "Curso 29: PHP: Introdução e Orientação a Objetos",
+    "data_criacao": "Back-end",
+    "descricao": "Conheça os fundamentos do PHP, a linguagem popular para desenvolvimento web com foco em POO.",
+    "link": "https://www.alura.com.br/curso/php-introducao-orientacao-objetos"
+  },
+  {
+    "nome": "Curso 30: Google Cloud Platform (GCP): Serviços Essenciais",
+    "data_criacao": "DevOps e Cloud",
+    "descricao": "Explore os principais serviços e ferramentas do Google Cloud Platform para deploy e gerenciamento.",
+    "link": "https://www.alura.com.br/curso/google-cloud-platform-servicos-essenciais"
+  },
+  {
+    "nome": "Curso 31: Next.js: SSR, SEO e Performance",
+    "data_criacao": "Frameworks Front-end",
+    "descricao": "Construa aplicações React com Server-Side Rendering e otimizações de performance e SEO.",
+    "link": "https://www.alura.com.br/curso/next-js-ssr-seo-performance"
+  },
+  {
+    "nome": "Curso 32: Estratégia de Carreira: Desenvolvedor Júnior",
+    "data_criacao": "Soft Skills",
+    "descricao": "Planeje seus próximos passos, crie um bom portfólio e prepare-se para entrevistas na área de TI.",
+    "link": "https://www.alura.com.br/curso/estrategia-carreira-junior"
+  },
+  {
+    "nome": "Curso 33: MongoDB: Banco de Dados NoSQL",
+    "data_criacao": "Banco de Dados",
+    "descricao": "Aprenda a modelar dados, fazer consultas e gerenciar um banco de dados NoSQL focado em documentos.",
+    "link": "https://www.alura.com.br/curso/mongodb-banco-dados-nosql"
+  },
+  {
+    "nome": "Curso 34: Microfrontends: Arquitetura e Implementação",
+    "data_criacao": "Arquitetura",
+    "descricao": "Divida seu frontend em partes menores e independentes para maior escalabilidade e gestão de times.",
+    "link": "https://www.alura.com.br/curso/microfrontends-arquitetura-implementacao"
+  },
+  {
+    "nome": "Curso 35: Redes de Computadores: Fundamentos de Networking",
+    "data_criacao": "Infraestrutura",
+    "descricao": "Entenda como a internet funciona, protocolos TCP/IP e conceitos básicos de redes de computadores.",
+    "link": "https://www.alura.com.br/curso/redes-computadores-fundamentos"
+  },
+  {
+    "nome": "Curso 36: React Native: Desenvolvimento Mobile com JavaScript",
+    "data_criacao": "Desenvolvimento Mobile",
+    "descricao": "Crie apps nativos usando React e JavaScript, compartilhando lógica entre plataformas.",
+    "link": "https://www.alura.com.br/curso/react-native-desenvolvimento-mobile-javascript"
+  },
+  {
+    "nome": "Curso 37: Design Responsivo: Media Queries e Mobile First",
+    "data_criacao": "Front-end Básico",
+    "descricao": "Construa layouts que se adaptam a qualquer tela, usando a abordagem Mobile First e media queries.",
+    "link": "https://www.alura.com.br/curso/design-responsivo-media-queries"
+  },
+  {
+    "nome": "Curso 38: Kotlin: Introdução à Programação",
+    "data_criacao": "Carreira Mobile/Android",
+    "descricao": "Aprenda a linguagem moderna, concisa e segura, oficial para o desenvolvimento Android.",
+    "link": "https://www.alura.com.br/curso/kotlin-introducao-programacao"
+  },
+  {
+    "nome": "Curso 39: Google Analytics 4 (GA4): Análise de Dados",
+    "data_criacao": "Marketing Digital",
+    "descricao": "Domine a nova versão do Google Analytics para medir o tráfego e o comportamento dos usuários.",
+    "link": "https://www.alura.com.br/curso/google-analytics-4-analise-dados"
+  },
+  {
+    "nome": "Curso 40: Python: POO e Design Patterns",
+    "data_criacao": "Back-end",
+    "descricao": "Aprofunde-se na Programação Orientada a Objetos em Python e nos principais Design Patterns.",
+    "link": "https://www.alura.com.br/curso/python-poo-design-patterns"
+  },
+  {
+    "nome": "Curso 41: Integração Contínua (CI): Github Actions e Jenkins",
+    "data_criacao": "DevOps",
+    "descricao": "Automatize a construção e o teste do seu código com as ferramentas de CI mais populares.",
+    "link": "https://www.alura.com.br/curso/integracao-continua-github-actions-jenkins"
+  },
+  {
+    "nome": "Curso 42: Desenvolvimento iOS com Swift e Xcode",
+    "data_criacao": "Carreira Mobile/iOS",
+    "descricao": "Crie aplicativos nativos para iPhone e iPad usando a linguagem Swift e o ambiente Xcode.",
+    "link": "https://www.alura.com.br/curso/desenvolvimento-ios-swift-xcode"
+  },
+  {
+    "nome": "Curso 43: Testes de Penetração e Ethical Hacking",
+    "data_criacao": "Segurança",
+    "descricao": "Técnicas e metodologias para encontrar vulnerabilidades e testar a segurança de sistemas.",
+    "link": "https://www.alura.com.br/curso/testes-penetracao-ethical-hacking"
+  },
+  {
+    "nome": "Curso 44: Scrum: Gestão Ágil de Projetos",
+    "data_criacao": "Gestão e Produto",
+    "descricao": "Aprenda a aplicar o framework Scrum para gerenciar projetos de software de forma ágil e colaborativa.",
+    "link": "https://www.alura.com.br/curso/scrum-gestao-agil-projetos"
+  },
+  {
+    "nome": "Curso 45: Liderança Técnica e Mentoria",
+    "data_criacao": "Soft Skills",
+    "descricao": "Desenvolva habilidades para guiar equipes, tomar decisões técnicas e mentorar outros desenvolvedores.",
+    "link": "https://www.alura.com.br/curso/lideranca-tecnica-mentoria"
+  },
+  {
+    "nome": "Curso 46: Docker Compose: Ambientes de Desenvolvimento",
+    "data_criacao": "DevOps",
+    "descricao": "Use o Docker Compose para configurar e gerenciar facilmente ambientes de desenvolvimento multi-container.",
+    "link": "https://www.alura.com.br/curso/docker-compose-ambientes-desenvolvimento"
+  },
+  {
+    "nome": "Curso 47: WebAssembly (Wasm): Introdução",
+    "data_criacao": "Desenvolvimento Web Avançado",
+    "descricao": "Conheça o novo padrão web que permite a execução de código de baixa latência no navegador.",
+    "link": "https://www.alura.com.br/curso/webassembly-introducao"
+  },
+  {
+    "nome": "Curso 48: TypeScript Avançado: Mapeamento e Utilidades",
+    "data_criacao": "Desenvolvimento Web",
+    "descricao": "Explore tipos genéricos, mapeamento e utilidades avançadas do TypeScript para projetos complexos.",
+    "link": "https://www.alura.com.br/curso/typescript-avancado-mapeamento-utilidades"
+  },
+  {
+    "nome": "Curso 49: Big Data: Ecossistema Hadoop e Spark",
+    "data_criacao": "Data Science",
+    "descricao": "Introdução às tecnologias para processamento de grandes volumes de dados, como Hadoop e Apache Spark.",
+    "link": "https://www.alura.com.br/curso/big-data-hadoop-spark"
+  },
+  {
+    "nome": "Curso 50: Rust: Introdução e Segurança de Memória",
+    "data_criacao": "Linguagens Modernas",
+    "descricao": "Aprenda a linguagem Rust, conhecida por sua performance e garantia de segurança de memória.",
+    "link": "https://www.alura.com.br/curso/rust-introducao-seguranca"
+  },
+  {
+    "nome": "Curso 51: JavaScript: Performance e Otimização",
+    "data_criacao": "Front-end Avançado",
+    "descricao": "Técnicas e ferramentas para otimizar o carregamento e a execução de código JavaScript no navegador.",
+    "link": "https://www.alura.com.br/curso/javascript-performance-otimizacao"
+  },
+  {
+    "nome": "Curso 52: NoSQL: Redis e Cache Distribuído",
+    "data_criacao": "Banco de Dados",
+    "descricao": "Use o Redis como um cache de alto desempenho para melhorar a velocidade e reduzir a carga do banco principal.",
+    "link": "https://www.alura.com.br/curso/nosql-redis-cache"
+  },
+  {
+    "nome": "Curso 53: Infraestrutura como Código (IaC) com Terraform",
+    "data_criacao": "DevOps e Cloud",
+    "descricao": "Provisione e gerencie sua infraestrutura em nuvem de forma declarativa usando o Terraform.",
+    "link": "https://www.alura.com.br/curso/iac-terraform-infraestrutura"
+  },
+  {
+    "nome": "Curso 54: Design Thinking: Inovação e Resolução de Problemas",
+    "data_criacao": "Design e Produto",
+    "descricao": "Metodologia para abordar problemas de forma criativa, focada nas necessidades do usuário.",
+    "link": "https://www.alura.com.br/curso/design-thinking-inovacao"
+  },
+  {
+    "nome": "Curso 55: API Gateway: Gerenciamento e Segurança",
+    "data_criacao": "Arquitetura",
+    "descricao": "Implemente um ponto de entrada único para seus microsserviços, gerenciando tráfego e autenticação.",
+    "link": "https://www.alura.com.br/curso/api-gateway-gerenciamento-seguranca"
+  },
+  {
+    "nome": "Curso 56: Programação Funcional em JavaScript",
+    "data_criacao": "Desenvolvimento Web Avançado",
+    "descricao": "Aprenda os conceitos de imutabilidade, funções puras e composição para código mais confiável.",
+    "link": "https://www.alura.com.br/curso/programacao-funcional-javascript"
+  },
+  {
+    "nome": "Curso 57: React Query (TanStack Query): Gestão de Estado",
+    "data_criacao": "Frameworks Front-end",
+    "descricao": "Gerenciamento de estado de servidor, cache de dados e otimização de requisições com React Query.",
+    "link": "https://www.alura.com.br/curso/react-query-gestao-estado"
+  },
+  {
+    "nome": "Curso 58: Data Viz: Visualização de Dados com D3.js",
+    "data_criacao": "Data Science",
+    "descricao": "Crie gráficos e visualizações de dados complexas e interativas usando a biblioteca D3.js.",
+    "link": "https://www.alura.com.br/curso/data-viz-visualizacao-dados-d3-js"
+  },
+  {
+    "nome": "Curso 59: Go (Golang): Concorrência e Performance",
+    "data_criacao": "Linguagens Modernas",
+    "descricao": "Descubra a linguagem Go, ideal para back-end e sistemas distribuídos, com foco em concorrência.",
+    "link": "https://www.alura.com.br/curso/go-concorrencia-performance"
+  },
+  {
+    "nome": "Curso 60: Metodologias Ágeis: Kanban e Lean",
+    "data_criacao": "Gestão e Produto",
+    "descricao": "Aprenda a otimizar o fluxo de trabalho e reduzir desperdícios com os métodos Kanban e Lean.",
+    "link": "https://www.alura.com.br/curso/metodologias-ageis-kanban-lean"
+  },
+  {
+    "nome": "Curso 61: Soft Skills: Comunicação e Feedback",
+    "data_criacao": "Soft Skills",
+    "descricao": "Melhore sua comunicação no ambiente de trabalho e aprenda a dar e receber feedback construtivo.",
+    "link": "https://www.alura.com.br/curso/soft-skills-comunicacao-feedback"
+  },
+  {
+    "nome": "Curso 62: Segurança: OAuth 2.0 e OpenID Connect",
+    "data_criacao": "Segurança",
+    "descricao": "Implemente autenticação e autorização modernas usando os protocolos OAuth 2.0 e OpenID Connect.",
+    "link": "https://www.alura.com.br/curso/seguranca-oauth-openid"
+  },
+  {
+    "nome": "Curso 63: Elixir: Introdução à Programação Funcional",
+    "data_criacao": "Linguagens Modernas",
+    "descricao": "Explore a linguagem Elixir, baseada em Erlang, ideal para sistemas distribuídos e de alta disponibilidade.",
+    "link": "https://www.alura.com.br/curso/elixir-introducao-programacao-funcional"
+  },
+  {
+    "nome": "Curso 64: SQL Server: T-SQL e Stored Procedures",
+    "data_criacao": "Banco de Dados",
+    "descricao": "Domine a sintaxe T-SQL e crie procedures para automatizar tarefas e otimizar o desempenho do SQL Server.",
+    "link": "https://www.alura.com.br/curso/sql-server-t-sql-stored-procedures"
+  },
+  {
+    "nome": "Curso 65: Testes de Usabilidade e Acessibilidade",
+    "data_criacao": "Design e Produto",
+    "descricao": "Garanta que seu produto seja fácil de usar e acessível a todas as pessoas, seguindo as diretrizes WCAG.",
+    "link": "https://www.alura.com.br/curso/testes-usabilidade-acessibilidade"
+  },
+  {
+    "nome": "Curso 66: Desenvolvimento de Jogos com Unity e C#",
+    "data_criacao": "Game Development",
+    "descricao": "Introdução ao desenvolvimento de jogos 2D e 3D usando o motor Unity e a linguagem C#.",
+    "link": "https://www.alura.com.br/curso/desenvolvimento-jogos-unity-csharp"
+  },
+  {
+    "nome": "Curso 67: JavaScript para IoT e Hardware",
+    "data_criacao": "Internet of Things",
+    "descricao": "Controle dispositivos e interaja com hardware usando Node.js e plataformas de IoT.",
+    "link": "https://www.alura.com.br/curso/javascript-iot-hardware"
+  },
+  {
+    "nome": "Curso 68: Carreira QA: Testes Manuais e Exploratórios",
+    "data_criacao": "Qualidade de Software",
+    "descricao": "Fundamentos da garantia de qualidade, elaboração de planos de teste e execução de testes exploratórios.",
+    "link": "https://www.alura.com.br/curso/carreira-qa-testes-manuais-exploratorios"
+  },
+  {
+    "nome": "Curso 69: Ethical Hacking: Técnicas de Exploração Web",
+    "data_criacao": "Segurança",
+    "descricao": "Aprofundamento em técnicas de exploração e defesa contra vulnerabilidades comuns em aplicações web.",
+    "link": "https://www.alura.com.br/curso/ethical-hacking-tecnicas-exploracao-web"
+  },
+  {
+    "nome": "Curso 70: Ruby on Rails: Desenvolvimento Web Ágil",
+    "data_criacao": "Back-end",
+    "descricao": "Desenvolvimento rápido de aplicações web usando o framework Ruby on Rails e sua filosofia 'convenção sobre configuração'.",
+    "link": "https://www.alura.com.br/curso/ruby-on-rails-desenvolvimento-web-agil"
+  },
+  {
+    "nome": "Curso 71: Desenvolvimento Front-end com SASS e Pré-processadores",
+    "data_criacao": "Front-end Básico",
+    "descricao": "Otimize seu CSS com variáveis, mixins e funções usando o pré-processador SASS.",
+    "link": "https://www.alura.com.br/curso/sass-pre-processadores-front-end"
+  },
+  {
+    "nome": "Curso 72: Análise de Dados com Power BI: Dashboard Interativo",
+    "data_criacao": "Data Science",
+    "descricao": "Crie dashboards dinâmicos e visualize dados complexos de forma clara usando o Microsoft Power BI.",
+    "link": "https://www.alura.com.br/curso/analise-dados-power-bi-dashboard"
+  },
+  {
+    "nome": "Curso 73: Python: Web Scraping com BeautifulSoup",
+    "data_criacao": "Desenvolvimento Web",
+    "descricao": "Extraia dados de sites web de forma eficiente e automatizada usando a biblioteca BeautifulSoup em Python.",
+    "link": "https://www.alura.com.br/curso/python-web-scraping-beautifulsoup"
+  },
+  {
+    "nome": "Curso 74: Gerenciamento de Projetos: PMBOK e Certificações",
+    "data_criacao": "Gestão e Produto",
+    "descricao": "Domine os processos e áreas de conhecimento do PMBOK para uma gestão de projetos estruturada.",
+    "link": "https://www.alura.com.br/curso/gerenciamento-projetos-pmbok-certificacoes"
+  },
+  {
+    "nome": "Curso 75: Kotlin para Back-end com Ktor Framework",
+    "data_criacao": "Back-end",
+    "descricao": "Crie aplicações de servidor de alta performance usando Kotlin e o framework assíncrono Ktor.",
+    "link": "https://www.alura.com.br/curso/kotlin-back-end-ktor"
+  },
+  {
+    "nome": "Curso 76: C++: Programação Orientada a Objetos",
+    "data_criacao": "Linguagens Nativas",
+    "descricao": "Aprofunde-se nos conceitos de POO e nas bibliotecas padrão da linguagem C++ para performance.",
+    "link": "https://www.alura.com.br/curso/cplusplus-programacao-orientada-objetos"
+  },
+  {
+    "nome": "Curso 77: Automação de Tarefas com Python (Selenium)",
+    "data_criacao": "Automação",
+    "descricao": "Automatize interações em navegadores e execute tarefas repetitivas usando Selenium e Python.",
+    "link": "https://www.alura.com.br/curso/automacao-tarefas-python-selenium"
+  },
+  {
+    "nome": "Curso 78: Banco de Dados Oracle: Introdução e PL/SQL",
+    "data_criacao": "Banco de Dados",
+    "descricao": "Conheça o ambiente Oracle e domine a linguagem PL/SQL para manipulação avançada de dados.",
+    "link": "https://www.alura.com.br/curso/oracle-introducao-pl-sql"
+  },
+  {
+    "nome": "Curso 79: Segurança: Proteção contra SQL Injection e XSS",
+    "data_criacao": "Segurança",
+    "descricao": "Aprenda a prevenir e mitigar as vulnerabilidades de injeção de SQL e Cross-Site Scripting (XSS).",
+    "link": "https://www.alura.com.br/curso/seguranca-sql-injection-xss"
+  },
+  {
+    "nome": "Curso 80: Arquitetura Hexagonal (Ports and Adapters)",
+    "data_criacao": "Arquitetura",
+    "descricao": "Implemente a Arquitetura Hexagonal para isolar a lógica de negócio das tecnologias de infraestrutura.",
+    "link": "https://www.alura.com.br/curso/arquitetura-hexagonal-ports-adapters"
+  },
+  {
+    "nome": "Curso 81: AWS Lambda: Serverless e Funções",
+    "data_criacao": "DevOps e Cloud",
+    "descricao": "Desenvolva e deploy de funções serverless na AWS, pagando apenas pelo tempo de execução do código.",
+    "link": "https://www.alura.com.br/curso/aws-lambda-serverless"
+  },
+  {
+    "nome": "Curso 82: Testes de Software: Tipos de Teste e Estratégias",
+    "data_criacao": "Qualidade de Software",
+    "descricao": "Visão geral e aplicação de testes de unidade, integração, funcionais e de aceitação.",
+    "link": "https://www.alura.com.br/curso/testes-software-tipos-estrategias"
+  },
+  {
+    "nome": "Curso 83: Carreira: Negociação de Salário e Entrevistas",
+    "data_criacao": "Soft Skills",
+    "descricao": "Técnicas para negociar sua remuneração de forma eficaz e se destacar em processos seletivos.",
+    "link": "https://www.alura.com.br/curso/negociacao-salario-entrevistas"
+  },
+  {
+    "nome": "Curso 84: Next.js com TypeScript e Prismic CMS",
+    "data_criacao": "Frameworks Front-end",
+    "descricao": "Crie um blog completo usando Next.js, tipagem do TypeScript e um CMS headless como o Prismic.",
+    "link": "https://www.alura.com.br/curso/nextjs-typescript-prismic-cms"
+  },
+  {
+    "nome": "Curso 85: CSS Grid Layout: Layouts Complexos",
+    "data_criacao": "Front-end Básico",
+    "descricao": "Domine o Grid Layout para criar estruturas de página bidimensionais e responsivas de forma eficiente.",
+    "link": "https://www.alura.com.br/curso/css-grid-layout"
+  },
+  {
+    "nome": "Curso 86: Machine Learning: Redes Neurais e Deep Learning",
+    "data_criacao": "Inteligência Artificial",
+    "descricao": "Introdução a redes neurais, arquiteturas de Deep Learning e frameworks como TensorFlow ou PyTorch.",
+    "link": "https://www.alura.com.br/curso/machine-learning-redes-neurais-deep-learning"
+  },
+  {
+    "nome": "Curso 87: Spring Security: Autenticação e Autorização",
+    "data_criacao": "Carreira Java",
+    "descricao": "Implemente segurança robusta em aplicações Java com o Spring Security.",
+    "link": "https://www.alura.com.br/curso/spring-security-autenticacao-autorizacao"
+  }
+]

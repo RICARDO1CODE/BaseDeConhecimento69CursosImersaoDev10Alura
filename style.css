@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;700&display=swap'); /* Fonte "Gothic A1" */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    /* Cores Gemini */
+    --gemini-blue: #1a73e8;
+    --gemini-red: #ea4335;
+    --gemini-yellow: #fbbc04;
+    --gemini-green: #34a853;
+    
+    /* Cores do Tema */
+    --primary-color: var(--gemini-blue); /* Cor principal para links e destaques */
+    --secondary-color: #e8eaed; /* Cor do texto claro */
+    --tertiary-color: #9aa0a6; /* Cor do texto secundário */
+    --bg-color: #202124; /* Cor de fundo escura */
+    --card-bg: #3c4043; /* Cor de fundo dos blocos (cards) */
+}
+
+body {
+    margin: 0;
+    background: var(--bg-color);
+    color: var(--secondary-color);
+    font-family: 'Gothic A1', sans-serif; /* Aplica a fonte */
+}
+
+/* Header (Barra de Pesquisa) */
+header {
+    padding: 2rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centralizado para desktop grande */
+    flex-direction: column; /* Organiza em coluna no centro */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg-color);
+    border-bottom: 1px solid var(--card-bg); /* Linha sutil de separação */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--secondary-color);
+}
+
+/* Container de Input/Busca (Simulando um pesquisador web) */
+header > div {
+    display: flex;
+    width: 100%;
+    max-width: 800px; /* Largura máxima para desktop grande */
+    border: 1px solid var(--tertiary-color);
+    border-radius: 2rem;
+    overflow: hidden;
+    background-color: var(--card-bg);
+}
+
+header input {
+    flex-grow: 1;
+    padding: 1rem 1.5rem;
+    font-size: 1.1rem;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--secondary-color);
+}
+
+header input::placeholder {
+    color: var(--tertiary-color);
+}
+
+header button {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    transition: background 0.3s, transform 0.1s;
+}
+
+/* Efeito Gemini no botão de busca */
+header button:hover {
+    background: linear-gradient(90deg, var(--gemini-blue), var(--gemini-green), var(--gemini-yellow), var(--gemini-red));
+    background-size: 400% 400%;
+    animation: gradientShift 4s ease infinite;
+    color: var(--bg-color);
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Conteúdo Principal (Cards) */
+main {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Responsivo, blocos de no mínimo 300px */
+    gap: 1.5rem;
+}
+
+/* Estilo do Bloco (Card) */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Link que torna o card inteiro clicável */
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block; /* Ocupa todo o espaço do <article> */
+    padding: 1.5rem;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--primary-color);
+}
+
+.card-link h2 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.card-link p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 0.75rem;
+}
+
+.card-link .data-criacao {
+    font-size: 0.9rem;
+    color: var(--tertiary-color);
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--bg-color);
+    padding-bottom: 0.5rem;
+}
+
+/* Rodapé (Footer) */
+.footer {
+    padding: 1.5rem 1rem;
+    border-top: 1px solid var(--card-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--bg-color);
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--tertiary-color);
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header > div {
+        max-width: 100%;
+        border-radius: 1rem;
+    }
+    
+    header button {
+        padding: 1rem 1rem;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr; /* Coluna única em telas pequenas */
+    }
+}
